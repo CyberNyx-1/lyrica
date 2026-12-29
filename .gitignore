@@ -1,0 +1,28 @@
+# Built files; they also hold test songs and videos.
+/target/
+# Pictures taken while checking the app, some with the person's own artwork in them.
+/shots/
+# Personal files Lyrica makes, in case any end up here.
+*.lyrica
+*.mp4
+*.zip
+settings.json
+# Keys and passwords. Lyrica needs none, so none should ever be here.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+# Notes from making Lyrica, and a font that isn't used.
+/MECHANICS.md
+/mechanics.json
+/assets/fonts/DeliusSwashCaps-Regular.ttf
+/assets/fonts/OFL-deliusswashcaps.txt
+# Songs and videos, so test media never ends up here.
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.mov
+*.exe
